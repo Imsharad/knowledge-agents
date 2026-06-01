@@ -1,5 +1,9 @@
 # Temporary files and directories
-tmp/
+# tmp/ - now more selective to allow scripts
+tmp/stu_*/
+tmp/archive/
+!tmp/*.sh
+!tmp/stu_template/
 *.tmp
 temp/
 
@@ -55,9 +59,11 @@ yarn-debug.log*
 yarn-error.log*
 
 # Environment variables
+.env
 .env.local
 .env.production
 .env.test
+**/.env
 
 # Archives and downloads
 Downloads/
@@ -66,3 +72,6 @@ Downloads/
 
 # Claude Code specific
 .claude/tmp/
+
+# Ignore student submission archives
+tmp/archive/
